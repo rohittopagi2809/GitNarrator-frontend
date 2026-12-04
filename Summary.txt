@@ -1,0 +1,15 @@
+Era - a period of development containing a group of related commits.
+An Era is a continuous period of active development, followed by a significant delay in development.
+
+A commit is like a checkpoint/snapshot of your code changes in Git.
+Suppose you are working on an e-commerce application:
+
+Monday
+Developer adds login API
+        ↓
+git commit
+        ↓
+"Added login API"
+
+
+Each commit records a specific set of changes
